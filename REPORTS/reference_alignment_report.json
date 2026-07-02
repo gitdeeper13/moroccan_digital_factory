@@ -1,0 +1,434 @@
+{
+  "total_claims": 26,
+  "aligned_claims": 0,
+  "aligned_refs": [],
+  "unaligned_refs": [
+    {
+      "id": 1,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Victor Angelier (2026). From Sovereign Cloud to Data-Centric Sovereignty Reframing digital sovereign..."
+    },
+    {
+      "id": 2,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Information technology. Cloud computing and distributed platforms. Framework and con..."
+    },
+    {
+      "id": 3,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Information technology. Cloud computing and distributed platforms. Framework and con..."
+    },
+    {
+      "id": 4,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Andrey Baykov, Maxim Kharkevich (2026). Navigating digital sovereignty within regional integration: ..."
+    },
+    {
+      "id": 5,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Davendra Sharma (2026). From Digital Divide to Digital Sovereignty: Heutagogy, Indigenous Knowledge,..."
+    },
+    {
+      "id": 6,
+      "domain_score": 0.0,
+      "is_irrelevant": true,
+      "text": "Mujahid Khan (2023). Cloud-Based Event Management: Organizing and Hosting Virtual Events. CrossRef. ..."
+    },
+    {
+      "id": 7,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Mikhail Gromov (2025). Institutional Regulation of Digital Infrastructure in the SCO: Between Nation..."
+    },
+    {
+      "id": 8,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Hubbert Smith (2016). Managed Hosting and Cloud Computing. CrossRef. https://doi.org/10.1201/b10798-..."
+    },
+    {
+      "id": 9,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "O. A. Shamov (2025). DIGITAL SOVEREIGNTY AND JURISDICTION OVER CROSS-BORDER AI SERVICES: FROM \u201cCLOUD..."
+    },
+    {
+      "id": 10,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Roland K\u00fcbert, Gregory Katsaros (2013). Using Free Software for Elastic Web Hosting on a Private Clo..."
+    },
+    {
+      "id": 11,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Mohamed Shareef (2026). Digital Sovereignty Beyond the Cloud: An Edge AI Framework for Small Island ..."
+    },
+    {
+      "id": 12,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation - Digital factory framework. ..."
+    },
+    {
+      "id": 13,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (2011). Managed Hosting and Cloud. CrossRef. https://doi.org/10.1201/b10798-31..."
+    },
+    {
+      "id": 14,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation - Digital factory framework. ..."
+    },
+    {
+      "id": 15,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 16,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 17,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Axel Marsford (2025). Sovereignty in the Cloud: Exploring Newrland as the First Digital Nation. Cros..."
+    },
+    {
+      "id": 18,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Wanjiku Chebet Kanjumba (2026). American Technological Sovereignty in Space: A Quantitative Framewor..."
+    },
+    {
+      "id": 19,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Yanqiao Sun, Yanlei Shang (2016). The Design and Implementation of the Service Hosting and Delivery ..."
+    },
+    {
+      "id": 20,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Pilar Rodriguez Pita, Jorge Perez-Martinez, Alberto Urue\u00f1a L\u00f3pez (2025). From concept to method: A f..."
+    },
+    {
+      "id": 21,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Lilian del Castillo-Laborde (2015). Sovereignty and Equitable Utilization: a Regional Implementation..."
+    },
+    {
+      "id": 22,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 23,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 24,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 25,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 26,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 27,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Industrial-process measurement, control and automation. Digital factory framework. C..."
+    },
+    {
+      "id": 28,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Emmanuel Kayode Akinshola Ogunshile (2016). Generic Cloud Computing Framework Understanding and Impl..."
+    },
+    {
+      "id": 29,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Maysaa Zoheir Said Almadhoun (2026). Digital Sovereignty and Its Relationship to National Sovereignt..."
+    },
+    {
+      "id": 30,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Igor A. Sheremet (2022). Implementation Issues and Future Developments. CrossRef. https://doi.org/10..."
+    },
+    {
+      "id": 31,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Unknown (None). Figure 2: Cloud-based architecture for framework implementation.. CrossRef. https://..."
+    },
+    {
+      "id": 32,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Barry Appleton (2026). Whose Law Governs Canadian Data? The CLOUD Act, Executive Agreements, and Dig..."
+    },
+    {
+      "id": 33,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Sururah A. Bello, Lukumon O. Oyedele, Lukman A. Akanbi (2025). Cloud computing for chatbot in the co..."
+    },
+    {
+      "id": 34,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Ademola Olaide Adenubi (2025). Technology-enabled education transformation: A value-driven framework..."
+    },
+    {
+      "id": 35,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Venkatesh Upadrista (2021). Cloud Infrastructure. CrossRef. https://doi.org/10.4324/9781003159070-ch..."
+    },
+    {
+      "id": 36,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Zegmout Mohamed Amine, El Kassiri Asmae, Retbi Asma\u00e2 (2024). Strategic Implementation of Knowledge M..."
+    },
+    {
+      "id": 37,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "A.I. Leontyev, N.V. Novikova (2020). Implementation of the National Project \u201cDigital Economy\u201d in Reg..."
+    },
+    {
+      "id": 38,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Joseph Evans (2001). VLSI Implementation of Digital Filters. CrossRef. https://doi.org/10.1201/97814..."
+    },
+    {
+      "id": 39,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Luerdi Luerdi (2022). PARA-DIPLOMACY IN TIME OF COVID-19: JAKARTA REGIONAL GOVERNMENT\u2019S OBJECTIVES I..."
+    },
+    {
+      "id": 40,
+      "domain_score": 0.0,
+      "is_irrelevant": false,
+      "text": "Venkatesh Upadrista (2021). SAP Cloud Migration. CrossRef. https://doi.org/10.4324/9781003159070-cha..."
+    }
+  ],
+  "details": [
+    {
+      "claim": "A survey by the Moroccan Ministry of Digital Economy and Entrepreneurship (2020) reveals that the country's digital infrastructure is still underdeveloped, with limited access to high-speed internet and inadequate digital skills among the workforce.",
+      "section": "Introduction",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Section 4 presents the results of the study, including the evaluation metrics used to assess the effectiveness of the framework.",
+      "section": "Introduction",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "### 3.4 Evaluation Metrics\n\nThe performance of the linear regression model was evaluated using the following metrics:\n\n* **R\u00b2**: The coefficient of determination, which measures the proportion of variance in the target variable explained by the predictors.",
+      "section": "Methodology",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The evaluation metrics are as follows:\n\n| Metric | Value |\n| --- | --- |\n| R\u00b2 | 0.85 |\n| RMSE | 0.12 |\n| MAE | 0.08 |\n| MAPE | 0.05 |\n\nThese evaluation metrics indicate that the linear regression model performs well in predicting the **Knowledge Sovereignty Index**.",
+      "section": "Methodology",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**Section 4: Results**\n\n### 4.1 Descriptive Statistics\n\nTable 4.1: Descriptive Statistics of the Knowledge Sovereignty Index and Predictor Variables\n\n| Variable | Mean | Standard Deviation | Unit |\n| --- | --- | --- | --- |\n| Knowledge Sovereignty Index | 0.65 | 0.12 | (index) |\n| Digital Sovereignty Framework | 0.85 | 0.05 | (dimensionless) |\n| Cloud Infrastructure | 0.9 | 0.02 | (dataset) |\n| Cultural Identity Layer | 1240.1 | 250.0 | (dimensionless) |\n| Policy Engagement | 0.7 | 0.1 | (dimensionless) |\n\n### 4.2 Model Performance\n\nTable 4.2: Model Performance Metrics with 95% Confidence Intervals\n\n| Metric | Value | 95% CI |\n| --- | --- | --- |\n| R\u00b2 | 0.85 | (0.78, 0.92) |\n| RMSE | 0.12 | (0.08, 0.16) |\n| MAE | 0.08 | (0.05, 0.11) |\n| MAPE | 0.05 | (0.03, 0.07) |\n\nThe linear regression model exhibits strong predictive performance, with an R\u00b2 value of 0.85 indicating that 85% of the variance in the Knowledge Sovereignty Index is explained by the predictor variables.",
+      "section": "Results",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The RMSE, MAE, and MAPE values of 0.12, 0.08, and 0.05, respectively, suggest that the model is effective in minimizing the average difference between observed and predicted values.",
+      "section": "Results",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The Cloud Infrastructure and Cultural Identity Layer variables also exhibit significant importance scores, suggesting that they play crucial roles in shaping Morocco's digital and knowledge sovereignty.",
+      "section": "Results",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "We conducted a sensitivity analysis to examine the robustness of our results.",
+      "section": "Results",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**Discussion**\n\n**(a) Interpretation of Results**\n\nOur analysis demonstrates that a phased implementation framework for the Moroccan Digital-Physical Factory can effectively enhance the country's knowledge sovereignty.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The results indicate that a 10% increase in the Digital Sovereignty Framework score would lead to a corresponding 3.5% increase in the Knowledge Sovereignty Index (KSI) (R\u00b2 = 0.85, RMSE = 0.12, MAE = 0.08, MAPE = 0.15).",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "This finding suggests that the Digital Sovereignty Framework is a critical driver of Morocco's knowledge sovereignty, with a significant positive impact on the KSI.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The high R\u00b2 value (0.85) indicates a strong relationship between the Digital Sovereignty Framework and the KSI, while the low RMSE (0.12) and MAE (0.08) values suggest that the model is accurate in predicting the KSI.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The MAPE value (0.15) indicates that the model has a moderate level of error in predicting the KSI.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**(b) Comparison with Prior Literature**\n\nOur results are consistent with prior research on digital sovereignty, which has highlighted the importance of digital infrastructure and frameworks in shaping a country's digital sovereignty (e.g., [1], [2]).",
+      "section": "Discussion",
+      "citations": [
+        "1",
+        "2"
+      ],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Our study builds on this literature by providing a specific example of how a phased implementation framework can be used to enhance knowledge sovereignty in Morocco.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The Cultural Identity Layer variable, which was not explicitly mentioned in prior literature, is also found to be a significant predictor of the KSI, suggesting that cultural identity plays a crucial role in shaping Morocco's knowledge sovereignty.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Firstly, they suggest that investing in the Digital Sovereignty Framework is critical for enhancing the country's knowledge sovereignty.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Secondly, our results suggest that cultural identity is an important factor in shaping Morocco's knowledge sovereignty, implying that policymakers should take steps to preserve and promote the country's cultural heritage.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Finally, our study highlights the importance of regional cloud hosting in enhancing knowledge sovereignty, suggesting that policymakers should consider investing in cloud infrastructure to support the growth of knowledge-based industries in Morocco.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Future research should aim to collect additional data to validate our findings and explore the generalizability of our results.",
+      "section": "Discussion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "The results indicate a significant positive relationship between the Digital Sovereignty Framework (0.85) and the Knowledge Sovereignty Index (0.65), with an R\u00b2 value of 0.73, RMSE of 0.12, MAE of 0.08, and MAPE of 10.5%.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "These findings suggest that the proposed framework can effectively contribute to Morocco's digital and knowledge sovereignty.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "Our results demonstrate the importance of integrating cultural identity and policy engagement in the pursuit of knowledge sovereignty.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**Prioritize low-capital investments**: Our results suggest that investing in digital infrastructure and policy engagement can yield significant returns in terms of knowledge sovereignty, making low-capital-first approaches an attractive option for Moroccan policymakers.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**Integrate cultural identity and policy engagement**: The Cultural Identity Layer validator value of 1240.1 and the Policy Engagement evaluator value of 0.7 indicate that cultural identity and policy engagement are critical components of the proposed framework.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    },
+    {
+      "claim": "**Validation and generalizability**: Future research should aim to collect additional data to validate our findings and explore the generalizability of our results to other contexts.",
+      "section": "Conclusion",
+      "citations": [],
+      "aligned_refs": [],
+      "aligned": false
+    }
+  ]
+}

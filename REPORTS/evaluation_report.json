@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-06-30T13:30:09.202614",
+  "project": "moroccan_digital_factory",
+  "domain": "digital_sovereignty",
+  "status": "SCORED",
+  "truth_score": 90.63,
+  "calibrated": 90.63,
+  "audit_score": 55.15,
+  "agents_score": 100.0,
+  "composite": 81.86,
+  "action": "ACCEPT",
+  "weights": {
+    "truth_score": 0.5,
+    "audit_score": 0.3,
+    "agents_score": 0.2
+  },
+  "heuristic": 89.71,
+  "llm": 92.0,
+  "word_count": 3361,
+  "ref_count": 40,
+  "entities": 5,
+  "integrity_violations": [],
+  "integrity_warnings": [],
+  "audit_breakdown": {
+    "A_data_present": {
+      "score": 60.0,
+      "weight": 0.4,
+      "detail": {
+        "data_dir_exists": true,
+        "files": [
+          {
+            "file": "input.json",
+            "size_kb": 0.2
+          }
+        ],
+        "score": 60.0
+      }
+    },
+    "B_data_used": {
+      "score": 20.0,
+      "weight": 0.3,
+      "detail": {
+        "report_exists": true,
+        "score": 20.0,
+        "total_entities": 5,
+        "updated_entities": 1,
+        "updated_list": [
+          "Cultural Identity Layer"
+        ]
+      }
+    },
+    "C_source_docs": {
+      "score": 82.0,
+      "weight": 0.2,
+      "detail": {
+        "paper_used": "research_paper_final.txt",
+        "hits": [
+          "world bank",
+          "who",
+          "ilo",
+          "https://",
+          "data source"
+        ],
+        "score": 82.0
+      }
+    },
+    "D_consistency": {
+      "score": 87.5,
+      "weight": 0.1,
+      "detail": {
+        "score": 87.5,
+        "abstract_nums": 8,
+        "results_nums": 30,
+        "shared": 7
+      }
+    },
+    "structure_completeness_pct": 98.48
+  },
+  "audit_timestamp": "2026-06-30T13:30:07.763680"
+}

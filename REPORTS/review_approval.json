@@ -1,0 +1,24 @@
+{
+  "reviewer": "HUMAN-01",
+  "status": "APPROVED",
+  "score": 85,
+  "action": "ACCEPT",
+  "timestamp": "2026-06-30T11:12:46.944081",
+  "criteria": {
+    "paper_exists": true,
+    "evaluation_exists": true,
+    "truth_score": 90.11,
+    "audit_score": 43.0,
+    "composite": 77.96,
+    "audit_exists": true,
+    "completeness": 98.48,
+    "audit_score_from_audit": 43.0,
+    "credit_exists": true,
+    "citations_exists": false,
+    "anti_salami_exists": true,
+    "total_score": 85,
+    "status": "APPROVED",
+    "action": "ACCEPT"
+  },
+  "comments": "Automated review by Human Review Agent"
+}

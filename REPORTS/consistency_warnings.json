@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-06-30T13:29:19.470197",
+  "warnings": [],
+  "metrics": {
+    "R²": {
+      "Discussion": [
+        0.85
+      ]
+    },
+    "RMSE": {
+      "Discussion": [
+        0.12
+      ]
+    },
+    "MAE": {
+      "Discussion": [
+        0.08
+      ]
+    },
+    "MAPE": {
+      "Discussion": [
+        0.15
+      ]
+    }
+  }
+}

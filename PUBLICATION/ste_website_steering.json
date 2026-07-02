@@ -1,0 +1,36 @@
+{
+  "ste_enabled": true,
+  "paper_title": "Moroccan Digital Factory",
+  "paper_keywords": [
+    "sovereignty",
+    "cloud",
+    "morocco",
+    "implementation",
+    "hosting",
+    "institute",
+    "existing",
+    "moroccan",
+    "baladi",
+    "regional",
+    "addresses",
+    "foreign",
+    "rite",
+    "hindered",
+    "physical",
+    "reliance",
+    "storage",
+    "affiliation",
+    "pursuit",
+    "framework"
+  ],
+  "paper_sections": [
+    "Introduction",
+    "Abstract",
+    "Methodology",
+    "Results",
+    "Discussion",
+    "Conclusion"
+  ],
+  "domain": "digital_sovereignty",
+  "consistency_target": 85
+}

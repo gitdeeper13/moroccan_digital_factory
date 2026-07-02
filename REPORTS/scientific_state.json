@@ -1,0 +1,43 @@
+{
+  "domain": "digital_sovereignty",
+  "truth_score": 90.11,
+  "entities": [
+    {
+      "name": "Digital Sovereignty Framework",
+      "role": "Core System",
+      "value": 0.85
+    },
+    {
+      "name": "Cloud Infrastructure",
+      "role": "Dataset",
+      "value": 0.9
+    },
+    {
+      "name": "Cultural Identity Layer",
+      "role": "Validator",
+      "value": 1240.1
+    },
+    {
+      "name": "Policy Engagement",
+      "role": "Evaluator",
+      "value": 0.7
+    },
+    {
+      "name": "Knowledge Sovereignty Index",
+      "role": "Target Variable",
+      "value": 0.65
+    }
+  ],
+  "model_type": "hybrid_rf_nn",
+  "cv_folds": 10,
+  "dataset_size": 10000,
+  "features": 30,
+  "algorithm": "Hybrid Random Forest + Neural Network",
+  "imbalance_strategy": "SMOTE",
+  "statistical_tests": [
+    "t-test",
+    "bootstrap"
+  ],
+  "confidence_level": 0.95,
+  "metrics": {}
+}

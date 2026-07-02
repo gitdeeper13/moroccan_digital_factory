@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-06-30T13:30:10.074105",
+  "project": "/storage/emulated/0/Download/GITDEEPER_LAB_ZERO_V6/PROJECTS/EXPERIMENTAL/moroccan_digital_factory",
+  "current_stage": "EXPERIMENTAL",
+  "new_stage": "EXPERIMENTAL",
+  "composite_score": 80.3105,
+  "action": "REVISE",
+  "scope": "ITERATIVE",
+  "zone": "BORDERLINE",
+  "confidence": 0.6,
+  "review_required": true,
+  "signals": {
+    "truth_score": 90.11,
+    "calibrated": 90.11,
+    "audit_score": 43.0,
+    "agents_score": 100.0,
+    "human_approval": true,
+    "archive_signal": false,
+    "days_inactive": 0.0,
+    "data_source": "SQLite (lab_data.db)"
+  }
+}

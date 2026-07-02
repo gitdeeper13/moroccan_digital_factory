@@ -1,0 +1,26 @@
+{
+  "project": "moroccan_digital_factory",
+  "database": "/storage/emulated/0/Download/GITDEEPER_LAB_ZERO_V6/DATA/lab_data.db",
+  "version": "V3-universal-dynamic",
+  "total_entities": 5,
+  "updated": 1,
+  "failed": 4,
+  "updated_entities": [
+    {
+      "entity": "Cultural Identity Layer",
+      "old_value": 1240.1,
+      "new_value": 1240.1,
+      "unit": "kg/ha",
+      "source": "World Bank API (live)",
+      "year": 2023,
+      "data_key": "cereal_yield_kg_per_ha"
+    }
+  ],
+  "failed_entities": [
+    "Digital Sovereignty Framework",
+    "Cloud Infrastructure",
+    "Policy Engagement",
+    "Knowledge Sovereignty Index"
+  ],
+  "api_indicators_fetched": 28
+}

@@ -1,0 +1,22 @@
+Moroccan Digital Factory
+========================
+A phased implementation framework for Moroccan digital sovereignty
+
+Status: EXPERIMENTAL
+Version: 0.1.0
+Last Updated: 2026-07-02
+
+Core Components:
+- Data collection & curation (Darija NLP)
+- Cloud-based processing pipeline
+- Open-source model fine-tuning
+- Policy & governance framework
+
+Key References:
+- Maroc Digital 2030 strategy
+- Cloud First roadmap (2025-2030)
+- UM6P African Supercomputing Center
+
+Current Phase: Data assembly & corpus construction
+
+Next Milestone: Prototype classification pipeline on rented cloud compute
