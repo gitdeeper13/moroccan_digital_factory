@@ -1,0 +1,151 @@
+{
+  "project": {
+    "name": "Moroccan Digital-Physical Factory",
+    "acronym": "MDF",
+    "version": "1.0.0",
+    "license": "MIT",
+    "status": "active",
+    "domain": "digital_sovereignty",
+    "author": {
+      "name": "Samir Baladi",
+      "affiliation": "Ronin Institute / Rite of Renaissance",
+      "orcid": "0009-0003-8903-0029",
+      "email": "gitdeeper@gmail.com"
+    },
+    "doi": "10.5281/zenodo.20496255",
+    "date": "June 2026"
+  },
+  "framework": {
+    "layers": 5,
+    "layers_names": [
+      "Data Infrastructure",
+      "Processing",
+      "Digital Representation",
+      "Cultural and Knowledge Identity",
+      "Governance and Sovereignty"
+    ],
+    "entry_points": ["Layer 2: Processing", "Layer 4: Cultural and Knowledge Identity"],
+    "phases": 6,
+    "phase_names": [
+      "Phase 0: Data and Corpus Assembly",
+      "Phase 1: Rented Processing Prototype",
+      "Phase 2: Semantic Fine-Tuning",
+      "Phase 3: Open Publication and Dataset Release",
+      "Phase 4: Institutional Partnership",
+      "Phase 5: Policy Engagement"
+    ]
+  },
+  "institutional_context": {
+    "um6p_toubkal": {
+      "name": "UM6P Toubkal Supercomputer",
+      "performance": "3.16 Petaflops",
+      "top500_ranking": 356,
+      "green500_ranking": 178,
+      "efficiency": "4.18 GFLOPS/W",
+      "compute_nodes": 1272,
+      "gpu": ["A100", "H100"],
+      "storage": "8 PB Lustre",
+      "energy": "1 MWp solar plant",
+      "access": "ssh <login>@toubkal.hpc.um6p.ma"
+    },
+    "oracle_cloud": {
+      "name": "Oracle Cloud Casablanca Region",
+      "investment": "$140M",
+      "status": "Active (April 2026)",
+      "regions": ["Casablanca", "Settat (planned)"],
+      "partner": "N+ONE Datacenters",
+      "description": "First hyperscaler cloud region in North Africa"
+    },
+    "ecodar": {
+      "name": "EcoDar Data Center",
+      "location": "Dakhla",
+      "type": "Sovereign / Green Data Center",
+      "status": "Emerging"
+    },
+    "jazari": {
+      "name": "JAZARI AI Centers of Excellence",
+      "root_center": "Rabat (Opening: January 12, 2026)",
+      "network": "Nationwide AI excellence centers",
+      "dakhla": "AI and Energy Transition"
+    },
+    "anrt": {
+      "name": "ANRT",
+      "role": "Regulatory Body for Telecom and Connectivity"
+    },
+    "ministry_digital": {
+      "name": "Ministry of Digital Transition and Administrative Reform",
+      "acronym": "MTNRA",
+      "strategy": "Maroc Digital 2030",
+      "cloud_roadmap": "Cloud First 2025–2030"
+    },
+    "add": {
+      "name": "Agence de Développement du Digital",
+      "role": "Digital Development Agency",
+      "open_data": "data.gov.ma",
+      "open_data_ranking": "#1 in Africa (ODIN 2020/2021)"
+    },
+    "ensias": {
+      "name": "ENSIAS",
+      "role": "Computer Science Education and Research"
+    },
+    "inpt": {
+      "name": "INPT",
+      "role": "Computer Science Education and Research"
+    }
+  },
+  "cloud_providers": {
+    "active": ["Oracle Cloud (Casablanca)"],
+    "evaluating": ["Microsoft Azure", "Amazon Web Services", "Google Cloud"],
+    "investment_total": "$1.1B",
+    "investment_period": "2024-2026"
+  },
+  "data_sources": {
+    "open_data_portal": {
+      "name": "data.gov.ma",
+      "managed_by": "ADD",
+      "apis": true,
+      "ranking": "#1 in Africa (ODIN 2020/2021)"
+    },
+    "hcp": {
+      "name": "High Commission for Planning",
+      "data": "Economic statistics, employment, national accounts"
+    }
+  },
+  "publications": {
+    "main_paper": {
+      "title": "A Phased Implementation Framework for the Moroccan Digital–Physical Factory: From Regional Cloud Hosting to National Knowledge Sovereignty",
+      "author": "Samir Baladi",
+      "date": "June 2026",
+      "doi": "10.5281/zenodo.20496255",
+      "institution": "Ronin Institute / Rite of Renaissance"
+    }
+  },
+  "risks": {
+    "data_residency": {
+      "description": "Renting non-Moroccan cloud compute may create tension with sovereignty objectives",
+      "mitigation": "Encryption, contractual deletion guarantees, migration plan to in-country hosting"
+    },
+    "vendor_dependency": {
+      "description": "Reliance on commercial cloud providers introduces vendor lock-in and pricing exposure",
+      "mitigation": "Build on portable, open-source tooling rather than provider-proprietary services"
+    },
+    "legitimacy_risk": {
+      "description": "Work produced outside institutional channels may face slower adoption by state bodies",
+      "mitigation": "Phase 4–5 sequencing, treat institutional engagement as a consequence of demonstrated output"
+    }
+  },
+  "references": [
+    "African Business. (2025, January 15). High-tech Moroccan university takes on the Ivy League.",
+    "HPCwire. (2026, January 8). Why 2026 is the year sovereign cloud finds its purpose.",
+    "Ministère de la Transition Numérique. (2024). Maroc Digital 2030.",
+    "Morocco World News. (2025, December 2). Morocco outlines 'Cloud First' roadmap.",
+    "Morocco World News. (2025, November 27). UM6P ranks 1st in North Africa.",
+    "LesEco. (2026). Bilan 2025: Le digital un levier stratégique.",
+    "Le Brief. (2026). Cloud souverain: PwC, Oracle et OneCloud s'allient.",
+    "L'Economiste. (2026). Oracle 1er hyperscaler à lancer un cloud public en Afrique du Nord.",
+    "Hespress. (2026). Oracle lance sa première région cloud en Afrique du Nord.",
+    "Le Desk. (2026). Oracle lance la première infrastructure cloud d'un hyperscaler en Afrique du Nord.",
+    "H24info. (2026). Innovation: Seghrouchni, chantier stratégie IA.",
+    "SAMENA Council. (2025). Cloud First roadmap 2025-2030."
+  ]
+}

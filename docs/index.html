@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moroccan Digital-Physical Factory | MDF</title>
+    <style>
+        :root {
+            --primary: #C1272D;
+            --secondary: #006233;
+            --accent: #C1272D;
+            --bg: #0a0a0a;
+            --surface: #1a1a1a;
+            --text: #e8e8e8;
+            --text-light: #f5f5dc;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        .navbar {
+            background: var(--bg);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 2px solid var(--accent);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--text-light); text-decoration: none; }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 0;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover, .nav-links a.active { color: var(--accent); border-bottom: 2px solid var(--accent); }
+        main { padding-top: 80px; min-height: calc(100vh - 300px); }
+        .hero {
+            background: rgba(0,0,0,0.3);
+            padding: 60px 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 0.5rem; color: var(--text-light); }
+        .badge {
+            background: rgba(193,39,45,0.15);
+            color: var(--accent);
+            padding: 8px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid var(--accent);
+        }
+        .card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .card h3 { color: var(--accent); margin-bottom: 15px; }
+        .stat-card {
+            background: rgba(0,0,0,0.3);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .stat-number { font-size: 2.5rem; font-weight: bold; color: var(--accent); }
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 25px; }
+        .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+        .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; }
+        .footer {
+            background: var(--bg);
+            padding: 3rem 2rem 1.5rem;
+            margin-top: 60px;
+            border-top: 3px solid var(--accent);
+        }
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 { color: var(--accent); margin-bottom: 1rem; font-size: 1.1rem; }
+        .footer-section ul { list-style: none; }
+        .footer-section ul li { margin-bottom: 6px; }
+        .footer-section a { color: var(--text-light); text-decoration: none; transition: color 0.3s; }
+        .footer-section a:hover { color: var(--accent); }
+        .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid rgba(255,255,255,0.1); opacity: 0.7; }
+        @media (max-width: 768px) { 
+            .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } 
+            .nav-links { display: none; } 
+        }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { color: var(--secondary); }
+        .subtitle { font-size: 1.1rem; opacity: 0.8; }
+        .footer-logo { font-size: 1.2rem; font-weight: bold; color: var(--accent); }
+        .footer-tag { font-size: 0.85rem; opacity: 0.8; margin-top: 4px; }
+        .footer-meta { font-size: 0.8rem; opacity: 0.6; margin-top: 8px; }
+        .inline-icon { margin-right: 6px; }
+        .highlight { color: var(--accent); font-weight: 600; }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">🔬 MDF Morocco</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">🏠 Home</a></li>
+                <li><a href="dashboard.html" class="">📊 Dashboard</a></li>
+                <li><a href="reports.html" class="">📄 Reports</a></li>
+                <li><a href="documentation.html" class="">📚 Documentation</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <section class="hero">
+            <div class="badge">digital sovereignty · cloud-first policy · June 2026</div>
+            <h1>🔬 Moroccan Digital–Physical Factory</h1>
+            <p class="subtitle">A Phased Implementation Framework: From Regional Cloud Hosting to National Knowledge Sovereignty</p>
+            <p>Morocco's pursuit of digital and knowledge sovereignty requires a foundational pyramid of capacities that cannot be built simultaneously without prohibitive capital expenditure. This paper by Samir Baladi (Ronin Institute / Rite of Renaissance, June 2026) proposes a phased, low-capital-first implementation pathway — beginning with regionally hosted cloud computing rather than national data-center construction, and deferring sovereign physical infrastructure to a later maturation stage.</p>
+        </section>
+        <div class="container">
+            <div class="grid-3">
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div>Layers of the Digital–Physical Pyramid</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">2025–2030</div>
+                    <div>Cloud First Roadmap Window</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3.16</div>
+                    <div>Petaflops · UM6P Toubkal HPC</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>📋 Project Overview</h3>
+                <p>The framework is grounded in Morocco's existing institutional landscape: UM6P's African Supercomputing Center (<span class="highlight">Toubkal, 3.16 Petaflops, TOP500 #356</span>), the government's <span class="highlight">"Cloud First" roadmap (2025–2030)</span> under the Maroc Digital 2030 strategy, and emerging sovereign data-center investment such as the <span class="highlight">EcoDar facility in Dakhla</span>. International providers — <span class="highlight">Oracle ($140M, Casablanca and Settat regions)</span>, with Microsoft, AWS, and Google Cloud reportedly evaluating Moroccan footholds — make regionally hosted compute available today without waiting for a national data-center build-out.</p>
+            </div>
+            <div class="card">
+                <h3>📄 Abstract</h3>
+                <p>We argue that the processing layer (classification, clustering, retrieval) and the cultural-identity layer (Moroccan-language and dialectal corpora) are the highest-leverage, lowest-cost entry points for independent researchers and small institutions, while infrastructure and governance layers should be approached through partnership and policy engagement rather than direct construction. The paper closes with a five-phase roadmap, a discussion of associated risks, and a research agenda for empirical validation.</p>
+            </div>
+            <div class="card">
+                <h3>🏗️ The Five-Layer Framework</h3>
+                <div class="grid-2">
+                    <div>
+                        <h4 style="color:var(--secondary); margin-bottom:8px;">1 · Data Infrastructure</h4>
+                        <p>Deferred and rented, not built — Morocco-resident or regional cloud capacity rather than capital investment in local data centers.</p>
+                    </div>
+                    <div>
+                        <h4 style="color:var(--secondary); margin-bottom:8px;">2 · Processing</h4>
+                        <p>Recommended primary entry point — classification, clustering, and retrieval on rented compute with open-source tooling.</p>
+                    </div>
+                    <div>
+                        <h4 style="color:var(--secondary); margin-bottom:8px;">3 · Digital Representation</h4>
+                        <p>Fine-tuning open-weight models on Moroccan-specific corpora (Darija, administrative and legal documents) rather than training from scratch.</p>
+                    </div>
+                    <div>
+                        <h4 style="color:var(--secondary); margin-bottom:8px;">4 · Cultural &amp; Knowledge Identity</h4>
+                        <p>Best suited to independent researchers — structuring Moroccan legal, historical, and cultural knowledge into citable open datasets.</p>
+                    </div>
+                </div>
+                <div style="margin-top:20px;">
+                    <h4 style="color:var(--secondary); margin-bottom:8px;">5 · Governance &amp; Sovereignty</h4>
+                    <p>Engagement with state institutions (Ministry of Digital Transition, ANRT, ADD) — pursued only after demonstrated output at Layers 2 and 4, not as a precondition.</p>
+                </div>
+            </div>
+            <div class="card">
+                <h3>🗺️ Phased Implementation Roadmap</h3>
+                <p><strong style="color:var(--accent)">Phase 0</strong> — Data and corpus assembly: collecting and cleaning Moroccan-language and domain-specific datasets from <span class="highlight">data.gov.ma</span> (APIs).</p>
+                <p><strong style="color:var(--accent)">Phase 1</strong> — Rented processing prototype: classification, clustering, and retrieval pipelines on <span class="highlight">Oracle Cloud Casablanca</span> (first hyperscaler in North Africa).</p>
+                <p><strong style="color:var(--accent)">Phase 2</strong> — Semantic fine-tuning: open-weight language models fine-tuned on assembled corpora.</p>
+                <p><strong style="color:var(--accent)">Phase 3</strong> — Open publication: datasets, weights, and methodology released on open-science infrastructure with DOIs.</p>
+                <p><strong style="color:var(--accent)">Phase 4</strong> — Institutional partnership: <span class="highlight">UM6P Toubkal HPC</span> (3.16 Petaflops) or in-country cloud regions for scaled compute.</p>
+                <p><strong style="color:var(--accent)">Phase 5</strong> — Policy engagement: <span class="highlight">ANRT, Ministry of Digital Transition, JAZARI AI Centers</span> — only after demonstrated reuse and citation.</p>
+            </div>
+            <div class="card">
+                <h3>⚠️ Risks &amp; Limitations</h3>
+                <p>Three risks are addressed: <strong>data residency</strong> (mitigated via encryption, contractual deletion guarantees, and a migration plan toward in-country hosting); <strong>vendor dependency</strong> (mitigated by building on portable, open-source tooling); and <strong>legitimacy risk</strong> (addressed by sequencing institutional engagement after demonstrated output, rather than before it).</p>
+            </div>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>📈 Dashboard</h3>
+                    <p>View live metrics and performance indicators</p>
+                    <a href="dashboard.html">Go to Dashboard →</a>
+                </div>
+                <div class="card">
+                    <h3>📄 Reports</h3>
+                    <p>Access research papers and analysis reports</p>
+                    <a href="reports.html">Go to Reports →</a>
+                </div>
+                <div class="card">
+                    <h3>📚 Documentation</h3>
+                    <p>Read technical documentation and methodology</p>
+                    <a href="documentation.html">Go to Documentation →</a>
+                </div>
+                <div class="card">
+                    <h3>🔗 Resources</h3>
+                    <p>Access datasets, citations, and external resources</p>
+                    <a href="#">View Resources →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-logo">🔬 MDF · Morocco</div>
+                <p class="footer-tag">A Phased Implementation Framework for National Knowledge Sovereignty</p>
+                <p style="margin-top:8px; font-size:0.85rem;">Version 1.0.0 · MIT License</p>
+                <p style="font-size:0.8rem; opacity:0.6;">DOI: 10.5281/zenodo.20496255</p>
+                <p style="font-size:0.8rem; opacity:0.6;">ORCID: 0009-0003-8903-0029</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="dashboard.html">⚙️ Dashboard</a></li>
+                    <li><a href="reports.html">📊 Reports</a></li>
+                    <li><a href="documentation.html">📚 Documentation</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Code Repositories</h3>
+                <ul>
+                    <li><a href="https://github.com/gitdeeper13/moroccan_digital_factory">🐙 GitHub (Primary) ↗</a></li>
+                    <li><a href="https://gitlab.com/gitdeeper13/moroccan_digital_factory">🦊 GitLab (Mirror) ↗</a></li>
+                    <li><a href="https://bitbucket.org/gitdeeper13/moroccan_digital_factory">🪣 Bitbucket ↗</a></li>
+                    <li><a href="https://codeberg.org/gitdeeper13/moroccan_digital_factory">🏔️ Codeberg ↗</a></li>
+                    <li><a href="https://pypi.org/project/moroccan_digital_factory/">🐍 PyPI Package ↗</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="https://doi.org/10.5281/zenodo.20496255">📄 Research Paper ↗</a></li>
+                    <li><a href="https://doi.org/10.5281/zenodo.20496255">📊 Zenodo Archive ↗</a></li>
+                    <li><a href="https://doi.org/10.17605/OSF.IO/253KJ">📋 OSF Registration ↗</a></li>
+                    <li><a href="https://orcid.org/0009-0003-8903-0029">👤 ORCID Profile ↗</a></li>
+                    <li><a href="mailto:gitdeeper@gmail.com">✉️ Contact Author</a></li>
+                </ul>
+            </div>
+        </div>
+         <div class="footer-bottom">
+            <p>Copyright © Moroccan Digital–Physical Factory 🏙 2026 | All rights reserved️</p>
+        </div>
+    </footer>
+</body>
+</html>
