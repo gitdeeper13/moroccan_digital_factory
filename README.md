@@ -232,6 +232,14 @@ git push origin feature/your-feature-name
 
 **Corresponding author:** Samir Baladi · [gitdeeper@gmail.com](mailto:gitdeeper@gmail.com) · ORCID: [0009-0003-8903-0029](https://orcid.org/0009-0003-8903-0029)
 
+
+## 🌐 Website
+
+| Page | URL |
+|---|---|
+| Homepage (primary) | https://gitdeeper13.github.io/moroccan_digital_factory/ |
+| Homepage (backup) | https://moroccan-digital-factory.netlify.app/ |
+
 **Website:** [gitdeeper13.github.io/moroccan_digital_factory](https://gitdeeper13.github.io/moroccan_digital_factory/) · [moroccan-digital-factory.netlify.app](https://moroccan-digital-factory.netlify.app/)
 
 ---
